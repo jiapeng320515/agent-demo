@@ -15,6 +15,14 @@ agent-demo/
 │   └── config.py      # 公共：环境变量 + 极简 .env 解析
 ├── books/
 │   └── sample.txt     # 示例书（用于演示）
+├── doc/               # 文档（README 除外）
+│   ├── ARCHITECTURE.md         # 架构规划
+│   ├── CODE_STANDARDS.md       # 代码规范
+│   ├── ENVIRONMENT.md          # 环境说明
+│   └── FEATURE_ARCHITECTURE.md # 功能蓝图
+├── images/            # 图片资源（架构图等 SVG）
+│   ├── feature-quadrant.svg
+│   └── feature-engines.svg
 ├── pyproject.toml
 ├── requirements.txt           # 核心零依赖说明
 ├── requirements-optional.txt  # 阶段二 / 三可选依赖
@@ -26,7 +34,7 @@ agent-demo/
 
 - **Python**：>= 3.12（推荐 3.12.x）
 - **依赖**：核心运行时**零第三方依赖**（仅标准库），直接 `python -m` 即可跑，无需安装任何包；阶段二 / 三的可选依赖见 `requirements-optional.txt`
-- 完整说明（uv / pip 两种安装方式、`.env` 配置、换模型）：见 **[ENVIRONMENT.md](./ENVIRONMENT.md)**
+- 完整说明（uv / pip 两种安装方式、`.env` 配置、换模型）：见 **[ENVIRONMENT.md](./doc/ENVIRONMENT.md)**
 
 ```bash
 # 阶段一验证环境：无需安装任何东西
@@ -112,6 +120,7 @@ python -m agent.reader_main --book books/sample.txt -q "费曼学习法是什么
 
 ## 规范与架构
 
-- **[ENVIRONMENT.md](./ENVIRONMENT.md)**：环境要求、依赖安装（uv / pip）、密钥配置。
-- **[ARCHITECTURE.md](./ARCHITECTURE.md)**：分层架构、模块职责、演进路线（阶段二 / 三）。
-- **[CODE_STANDARDS.md](./CODE_STANDARDS.md)**：代码规范，新增 / 修改代码必须遵循。
+- **[ENVIRONMENT.md](./doc/ENVIRONMENT.md)**：环境要求、依赖安装（uv / pip）、密钥配置。
+- **[ARCHITECTURE.md](./doc/ARCHITECTURE.md)**：分层架构、模块职责、演进路线（阶段二 / 三）。
+- **[CODE_STANDARDS.md](./doc/CODE_STANDARDS.md)**：代码规范，新增 / 修改代码必须遵循。
+- **[FEATURE_ARCHITECTURE.md](./doc/FEATURE_ARCHITECTURE.md)**：功能蓝图（17 项能力、四象限优先级、实现引擎分工）。

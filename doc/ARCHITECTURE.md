@@ -45,10 +45,13 @@ agent-demo/
 │   ├── reader.py        # 能力层
 │   └── reader_main.py   # 入口层
 ├── books/               # 读书 agent 的书（阶段一为 txt）
+├── doc/                 # 文档（README 除外）
+│   ├── ARCHITECTURE.md  # 本文档
+│   ├── CODE_STANDARDS.md
+│   ├── ENVIRONMENT.md
+│   └── FEATURE_ARCHITECTURE.md
+├── images/              # 图片资源（架构图等 SVG）
 ├── tests/               # 测试（阶段规划，预留）
-├── ARCHITECTURE.md      # 本文档
-├── CODE_STANDARDS.md    # 代码规范
-├── ENVIRONMENT.md       # 环境说明
 └── README.md
 ```
 

@@ -67,5 +67,20 @@
 
 ## 10. 文档同步
 
-- 新增模块 / 工具 / 入口 → 同步更新 `ARCHITECTURE.md` 和 `README.md`。
+- 新增模块 / 工具 / 入口 → 同步更新 `doc/ARCHITECTURE.md` 和 `README.md`。
 - 修改环境变量 → 同步更新 `.env.example`。
+
+## 11. 目录规划
+
+根目录只保留 `README.md` 与工程文件；文档、图片分类存放，新增内容遵循同一模式：
+
+| 位置 | 存放内容 |
+|------|---------|
+| 根目录 | `README.md`、`pyproject.toml`、`requirements*.txt`、`.env.example` |
+| `agent/` | 代码（能力层 + 入口层 + 公共层） |
+| `books/` | 书 / 数据文件 |
+| `doc/` | 除 README 外的所有 Markdown 文档 |
+| `images/` | 图片 / SVG 等资源 |
+
+- 新增文档 → 放 `doc/`，并从 README 链接；
+- 新增图片 → 放 `images/`；`doc/` 内的文档引用图片用相对路径 `../images/xxx`，根目录的 README 用 `./images/xxx`。
